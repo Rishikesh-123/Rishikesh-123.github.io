@@ -114,12 +114,12 @@
 
 <div class="ledger" role="region" aria-label="Highlights">
   <div class="wrap">
-    <div class="cell"><div class="fig" data-to="500" data-suffix="+">500+</div><p>internal users on a Data-as-a-Service platform I helped deliver at Deutsche Bank</p></div>
-    <div class="cell"><div class="fig" data-to="2" data-prefix="$" data-suffix="M+">$2M+</div><p>increase in portfolio value my financial models and analysis contributed to, across 200+ assets</p></div>
-    <div class="cell"><div class="fig" data-to="30" data-suffix="%">30%</div><p>less manual reporting effort after automating with Python and SQL</p></div>
-    <div class="cell"><div class="fig" data-to="30" data-suffix="+">30+</div><p>systems consolidated and governed in a fintech platform program</p></div>
-    <div class="cell"><div class="fig" data-to="3.89" data-dec="2">3.89</div><p>GPA in the STEM-designated MBA at the Mason School of Business</p></div>
-    <div class="cell"><div class="fig">CFA</div><p>Level I passed (February 2026). Level II exam taken in November 2026</p></div>
+    <div class="cell"><div class="fig" data-to="500" data-suffix="+">500+</div><p>internal users on a Data-as-a-Service platform I helped deliver at Deutsche Bank</p><span class="src">Source: CV, Deutsche Bank role</span></div>
+    <div class="cell"><div class="fig" data-to="2" data-prefix="$" data-suffix="M+">$2M+</div><p>increase in portfolio value my financial models and analysis contributed to, across 200+ assets</p><span class="src">Source: CV, DWS role</span></div>
+    <div class="cell"><div class="fig" data-to="30" data-suffix="%">30%</div><p>less manual reporting effort after automating with Python and SQL</p><span class="src">Source: CV, DWS role</span></div>
+    <div class="cell"><div class="fig" data-to="30" data-suffix="+">30+</div><p>systems consolidated and governed in a fintech platform program</p><span class="src">Source: CV, DWS role</span></div>
+    <div class="cell"><div class="fig" data-to="3.89" data-dec="2">3.89</div><p>GPA in the STEM-designated MBA at the Mason School of Business</p><span class="src">Source: William &amp; Mary Mason transcript</span></div>
+    <div class="cell"><div class="fig">CFA</div><p>Level I passed (February 2026). Level II exam taken in November 2026</p><span class="src">Source: CFA Institute candidate record</span></div>
   </div>
 </div>
 
@@ -173,10 +173,10 @@
     </article>
 
     <article class="row">
-      <div class="when"><b>Jul 2022 – Jul 2025</b>Pune, India<br>Deutsche Bank Group, including DWS</div>
+      <div class="when"><b>Jul 2022 – Jul 2025</b>Pune, India</div>
       <div class="body">
         <h3>Associate</h3>
-        <p class="org">DWS (Deutsche Bank Group)</p>
+        <p class="org">DWS, Deutsche Bank Group</p>
         <div class="roles" aria-label="Role progression">
           <span>Technology Analyst, Deutsche Bank</span><span>Senior Technology Analyst, DWS</span><span>Associate, DWS</span>
         </div>
@@ -199,7 +199,7 @@
     <div class="sec-head"><h2>Projects</h2><span class="tag">AI applied to financial documents</span></div>
 
     <div class="grid">
-      <article class="card wide">
+      <article class="card">
         <header><h3>10-K Analyzer</h3><span class="pill wip">In progress</span></header>
         <p>Pulls a company's annual report from SEC EDGAR and turns it into clean text ready for a language model. The first three steps below work today. The rest are what I am building next.</p>
         <div class="pipe-label"><span class="k-done"><i></i>Built</span><span class="k-next"><i></i>Next</span></div>
@@ -212,41 +212,54 @@
           <li class="next"><span>06</span>Verify every quote against the filing</li>
           <li class="next"><span>07</span>Year-over-year risk comparison</li>
         </ol>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/tenk-analyzer/blob/main/edgar.py" target="_blank" rel="noopener">Working code (edgar.py)</a><a href="https://github.com/Rishikesh-123/tenk-analyzer" target="_blank" rel="noopener">Repo and README</a></p>
         <div class="stack"><span>Python</span><span>SEC EDGAR</span><span>requests</span><span>BeautifulSoup</span><span>Claude API</span><span>Streamlit (planned)</span></div>
-        <a class="repo" href="https://github.com/Rishikesh-123/tenk-analyzer" target="_blank" rel="noopener">View on GitHub</a>
       </article>
 
       <article class="card">
         <header><h3>Bank Lending Signal Pipeline</h3><span class="pill done">Research project</span></header>
         <p>Built for Prof. Scott Gibson to screen 10-K filings for commercial bank lending relationships in micro and nano-cap stocks. It pulls debt notes from EDGAR, has Claude extract structured lender data and writes a color-coded Excel file, across a 74-company universe.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/Gibson-pipeline/blob/main/config.py" target="_blank" rel="noopener">74-company universe (config.py)</a><a href="https://github.com/Rishikesh-123/Gibson-pipeline/blob/main/pipeline.py" target="_blank" rel="noopener">Pipeline code</a><a href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">README</a></p>
         <div class="stack"><span>Python</span><span>edgartools</span><span>Claude API</span><span>openpyxl</span></div>
-        <a class="repo" href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">View on GitHub</a>
       </article>
 
       <article class="card">
         <header><h3>Case Analyst AI</h3><span class="pill done">Working app</span></header>
         <p>Upload an MBA case study as a PDF and get back a structured analysis: core problem, stakeholders, financial highlights, options and a recommendation. Built with the Claude API and a Streamlit interface.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/case-analyst-ai/blob/main/app.py" target="_blank" rel="noopener">App code (app.py)</a><a href="https://github.com/Rishikesh-123/case-analyst-ai" target="_blank" rel="noopener">README</a></p>
         <div class="stack"><span>Python</span><span>Streamlit</span><span>Claude API</span><span>PyPDF2</span></div>
-        <a class="repo" href="https://github.com/Rishikesh-123/case-analyst-ai" target="_blank" rel="noopener">View on GitHub</a>
       </article>
 
       <article class="card">
         <header><h3>Nike WACC and DCF Valuation</h3><span class="pill done">MBA coursework</span></header>
         <p>A DCF and WACC model testing whether Nike's stock was fairly priced, with sensitivity across capital structure and growth assumptions. AI tools sped up research and scenario testing, and the findings went into an executive-ready presentation.</p>
+        <p class="proof"><b>Proof</b><span>Course deliverable, shared on request</span></p>
         <div class="stack"><span>Excel</span><span>DCF</span><span>WACC</span><span>Claude</span></div>
       </article>
 
       <article class="card">
-        <header><h3>Predictive Analytics and Risk Model Validation</h3><span class="pill done">MBA case study</span></header>
+        <header><h3>Predictive Risk Model Validation</h3><span class="pill done">MBA case study</span></header>
         <p>Applied predictive modeling to a dataset of 1,000+ records to test whether historical behavior reliably predicted future outcomes, then explained the results to a non-technical audience with Tableau.</p>
+        <p class="proof"><b>Proof</b><span>Course deliverable, shared on request</span></p>
         <div class="stack"><span>Predictive modeling</span><span>Tableau</span><span>Model validation</span></div>
       </article>
+
+      <article class="card">
+        <header><h3>Slide Deck Generator</h3><span class="pill done">Working script</span></header>
+        <p>Turns a topic and notes into a structured PowerPoint outline with Claude and LangChain, then builds the file with python-pptx.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/slide-deck-generator/blob/main/presentation.pptx" target="_blank" rel="noopener">Sample output (.pptx)</a><a href="https://github.com/Rishikesh-123/slide-deck-generator/blob/main/app.py" target="_blank" rel="noopener">Code (app.py)</a></p>
+        <div class="stack"><span>Python</span><span>LangChain</span><span>Claude API</span><span>python-pptx</span></div>
+      </article>
+
+      <article class="card">
+        <header><h3>Research Synthesizer</h3><span class="pill wip">Prototype</span></header>
+        <p>A LangChain agent prototype that pairs web search with Claude to gather and synthesize sources. Early stage: the structure is in place and it is not finished.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/research-synthesizer/blob/main/app.py" target="_blank" rel="noopener">Code (app.py)</a><a href="https://github.com/Rishikesh-123/research-synthesizer" target="_blank" rel="noopener">README</a></p>
+        <div class="stack"><span>Python</span><span>LangChain</span><span>Claude API</span></div>
+      </article>
+
     </div>
 
-    <div class="more">
-      <div><h3>Slide Deck Generator</h3>Turns a topic and notes into a structured PowerPoint outline with Claude and LangChain, then builds the file with python-pptx. <a href="https://github.com/Rishikesh-123/slide-deck-generator" target="_blank" rel="noopener">GitHub</a></div>
-      <div><h3>Research Synthesizer</h3>A LangChain agent prototype that pairs web search with Claude to gather and synthesize sources. <a href="https://github.com/Rishikesh-123/research-synthesizer" target="_blank" rel="noopener">GitHub</a></div>
-    </div>
   </div>
 </section>
 

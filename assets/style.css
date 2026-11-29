@@ -268,3 +268,12 @@ section { padding: 80px 0 8px; scroll-margin-top: 58px; }
   .card { padding: 20px; }
   .position .line { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* proof + sources */
+.card .proof { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; font-size: 14.5px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--rule); }
+.card .proof b { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--good); }
+.card .proof a { font-weight: 600; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+.card .proof span { color: var(--muted); }
+.card .stack { margin-top: 0; }
+.card .pipe { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.cell .src { display: block; margin-top: 10px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
