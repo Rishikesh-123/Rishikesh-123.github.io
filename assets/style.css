@@ -93,10 +93,9 @@ h1, h2, h3 { text-wrap: balance; }
 .pulse { transform-origin: center; transform-box: fill-box; animation: pulse 2.2s ease-out infinite; }
 @keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
 .hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px 56px; align-items: center; }
-.portrait-card { margin: 0; justify-self: end; width: min(100%, 360px); position: relative; }
-.portrait-card::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 2px solid var(--hero-accent); z-index: 0; }
-.portrait-card img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 18%; background: #101c2e; }
-.portrait-card figcaption { position: relative; z-index: 1; background: rgba(8,14,26,.92); padding: 12px 16px; border-top: 3px solid var(--hero-accent); display: grid; gap: 2px; }
+.portrait-card { margin: 0; justify-self: end; width: min(100%, 340px); position: relative; overflow: hidden; border-radius: 6px; border: 1px solid rgba(238,241,246,.22); box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.portrait-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 10%; filter: saturate(.92) brightness(.93); }
+.portrait-card figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 56px 18px 16px; background: linear-gradient(to top, rgba(8,14,26,.96) 0%, rgba(8,14,26,.75) 45%, rgba(8,14,26,0) 100%); display: grid; gap: 2px; }
 .portrait-card figcaption b { font-size: 16px; font-weight: 700; }
 .portrait-card figcaption span { font-size: 13px; color: var(--hero-muted); line-height: 1.4; }
 .hero .position { grid-column: 1 / -1; }
