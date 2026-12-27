@@ -179,9 +179,16 @@
 
 <section id="projects">
   <div class="wrap reveal">
-    <div class="sec-head"><h2>Projects</h2><span class="tag">AI applied to financial documents. Start with the first two</span></div>
+    <div class="sec-head"><h2>Projects</h2><span class="tag">AI applied to financial documents. Start with the first three</span></div>
 
     <div class="grid">
+      <article class="card wide">
+        <header><h3>Big Tech Finance Data Agent</h3><span class="pill done">Featured · Live demo</span></header>
+        <p>Ask a plain-English question about Apple, Microsoft, Alphabet, Amazon, Meta or Nvidia and get back the SQL, a table and a chart. A Python and pandas ETL loads SEC filing data into SQLite, SQL views handle the calculations, and a read-only safety guard with 15 tests checks every query. The public Streamlit demo replays saved answers; the full agent runs locally. Built with AI assistance.</p>
+        <p class="proof"><b>Proof</b><a href="https://finance-data-agent.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Rishikesh-123/finance-data-agent/blob/main/agent/guard.py" target="_blank" rel="noopener">Safety guard (guard.py)</a><a href="https://github.com/Rishikesh-123/finance-data-agent" target="_blank" rel="noopener">GitHub repo</a></p>
+        <div class="stack"><span>Python</span><span>pandas</span><span>SQL</span><span>SQLite</span><span>Claude API</span><span>Streamlit</span></div>
+      </article>
+
       <article class="card">
         <header><h3>Bank Lending Signal Pipeline</h3><span class="pill done">Featured · Research project</span></header>
         <p>Built for Prof. Scott Gibson to screen 10-K filings for commercial bank lending relationships in micro and nano-cap stocks. It pulls debt notes from EDGAR, has Claude extract structured lender data and writes a color-coded Excel file, across a 66-company universe.</p>
