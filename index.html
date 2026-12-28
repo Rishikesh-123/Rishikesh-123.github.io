@@ -78,7 +78,7 @@
       <p class="lede">Three years building data platforms and portfolio models at DWS and Deutsche Bank: a 200+ asset portfolio, reporting data for 450+ users. Now at William &amp; Mary, building tools that pull lender data out of SEC filings. <strong>CFA Level I passed, Level II candidate (exam taken Nov 2026).</strong></p>
       <div class="cta">
         <a class="btn" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-        <a class="btn ghost" href="#projects">See the lending pipeline</a>
+        <a class="btn ghost" href="#projects">See my projects</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn ghost" href="https://github.com/Rishikesh-123" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -92,7 +92,7 @@
       <dl>
         <div class="line"><dt>Now</dt><dd><b>MBA candidate</b>, William &amp; Mary Mason School of Business. Finance and Business Analytics, May 2027</dd></div>
         <div class="line"><dt>Before</dt><dd><b>Deutsche Bank Group</b> (including DWS), 2022 to 2025</dd></div>
-        <div class="line"><dt>Building</dt><dd>A 10-K analyzer that pulls SEC filings into LLM risk analysis</dd></div>
+        <div class="line"><dt>Built</dt><dd>A <a href="https://finance-data-agent.streamlit.app/" target="_blank" rel="noopener">live finance data agent</a> that answers plain-English questions from SEC filing data</dd></div>
         <div class="line"><dt>Seeking</dt><dd><b>Full-time from 2027</b>: AI, data and business analytics, data engineering, financial analysis, fintech and strategy, in any industry</dd></div>
       </dl>
     </aside>
@@ -116,7 +116,7 @@
       <div>
         <h3>Data and finance, and now AI on top.</h3>
         <p>I spent three years at Deutsche Bank Group in Pune, moving from technology analyst to associate. The work was the data platforms and financial models that portfolio and business teams relied on every day.</p>
-        <p>Now I am completing a STEM-designated MBA at William &amp; Mary and building AI tools that turn long documents into structured data, starting with the ones finance teams read most: 10-K filings, case studies and research. My 10-K Analyzer is being built to check every quote the model returns against the filing itself.</p>
+        <p>Now I am completing a STEM-designated MBA at William &amp; Mary and building AI tools that turn long documents into structured data, starting with the ones finance teams read most: 10-K filings, case studies and research. My Finance Data Agent answers plain-English questions about six big tech companies and links its figures to the SEC filings they come from.</p>
       </div>
       <div class="facts">
         <div class="fact"><span>Education</span><p>MBA, Finance and Business Analytics, William &amp; Mary (May 2027). B.Tech, IIT (BHU) Varanasi</p></div>
@@ -179,13 +179,13 @@
 
 <section id="projects">
   <div class="wrap reveal">
-    <div class="sec-head"><h2>Projects</h2><span class="tag">AI applied to financial documents. Start with the first three</span></div>
+    <div class="sec-head"><h2>Projects</h2><span class="tag">AI, data and finance. Start with the first three</span></div>
 
     <div class="grid">
-      <article class="card wide">
+      <article class="card">
         <header><h3>Big Tech Finance Data Agent</h3><span class="pill done">Featured · Live demo</span></header>
-        <p>Ask a plain-English question about Apple, Microsoft, Alphabet, Amazon, Meta or Nvidia and get back the SQL, a table and a chart. A Python and pandas ETL loads SEC filing data into SQLite, SQL views handle the calculations, and a read-only safety guard with 15 tests checks every query. The public Streamlit demo replays saved answers; the full agent runs locally. Built with AI assistance.</p>
-        <p class="proof"><b>Proof</b><a href="https://finance-data-agent.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Rishikesh-123/finance-data-agent/blob/main/agent/guard.py" target="_blank" rel="noopener">Safety guard (guard.py)</a><a href="https://github.com/Rishikesh-123/finance-data-agent" target="_blank" rel="noopener">GitHub repo</a></p>
+        <p>Ask a plain-English question about Apple, Microsoft, Alphabet, Amazon, Meta or Nvidia and get back an answer, a chart, a table and the SQL behind them. Figures on the dashboard link to the SEC filings they come from. In a 30-question test asked three times over, 88 of 90 answers were marked right. The live demo takes 3 of your own questions per visit. Built with AI assistance.</p>
+        <p class="proof"><b>Proof</b><a href="https://finance-data-agent.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Rishikesh-123/finance-data-agent#accuracy" target="_blank" rel="noopener">Accuracy test</a><a href="https://github.com/Rishikesh-123/finance-data-agent" target="_blank" rel="noopener">GitHub repo</a></p>
         <div class="stack"><span>Python</span><span>pandas</span><span>SQL</span><span>SQLite</span><span>Claude API</span><span>Streamlit</span></div>
       </article>
 
@@ -197,27 +197,10 @@
       </article>
 
       <article class="card">
-        <header><h3>Case Analyst AI</h3><span class="pill done">Featured · Working app</span></header>
-        <p>Upload an MBA case study as a PDF and get back a structured analysis: core problem, stakeholders, financial highlights, options and a recommendation. Built with the Claude API and a Streamlit interface.</p>
-        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/case-analyst-ai/blob/main/app.py" target="_blank" rel="noopener">App code (app.py)</a><a href="https://github.com/Rishikesh-123/case-analyst-ai" target="_blank" rel="noopener">README</a></p>
-        <div class="stack"><span>Python</span><span>Streamlit</span><span>Claude API</span><span>PyPDF2</span></div>
-      </article>
-
-      <article class="card">
-        <header><h3>10-K Analyzer</h3><span class="pill wip">In progress</span></header>
-        <p>Pulls a company's annual report from SEC EDGAR and turns it into clean text ready for a language model. The first three steps below work today. The rest are what I am building next.</p>
-        <div class="pipe-label"><span class="k-done"><i></i>Built</span><span class="k-next"><i></i>Next</span></div>
-        <ol class="pipe">
-          <li><span>01</span>Ticker to SEC ID</li>
-          <li><span>02</span>Find 10-K filings</li>
-          <li><span>03</span>Filing to plain text</li>
-          <li class="next"><span>04</span>Isolate Item 1A Risk Factors</li>
-          <li class="next"><span>05</span>Claude risk summary</li>
-          <li class="next"><span>06</span>Verify every quote against the filing</li>
-          <li class="next"><span>07</span>Year-over-year risk comparison</li>
-        </ol>
-        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/tenk-analyzer/blob/main/edgar.py" target="_blank" rel="noopener">Working code (edgar.py)</a><a href="https://github.com/Rishikesh-123/tenk-analyzer" target="_blank" rel="noopener">Repo and README</a></p>
-        <div class="stack"><span>Python</span><span>SEC EDGAR</span><span>requests</span><span>BeautifulSoup</span><span>Claude API</span><span>Streamlit (planned)</span></div>
+        <header><h3>QueryPilot</h3><span class="pill done">Featured · Runs locally</span></header>
+        <p>A text-to-SQL agent for a sample e-commerce database. Ask a question and it checks the tables, writes the SQL, runs it and shows the query with its answer. A safety gate allows only read-only queries. On a fixed 10-question test, its first run got 9 right at 4.8 seconds a question on average.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/querypilot/blob/main/agent.py" target="_blank" rel="noopener">Agent code (agent.py)</a><a href="https://github.com/Rishikesh-123/querypilot/blob/main/evaluate.py" target="_blank" rel="noopener">Test questions (evaluate.py)</a><a href="https://github.com/Rishikesh-123/querypilot" target="_blank" rel="noopener">README</a></p>
+        <div class="stack"><span>Python</span><span>LangChain</span><span>Claude Haiku</span><span>SQL</span><span>SQLite</span></div>
       </article>
 
       <article class="card">
@@ -241,8 +224,6 @@
         <div class="stack"><span>Predictive modeling</span><span>Tableau</span><span>Model validation</span></div>
       </article>
     </div>
-    <p class="also">Also built: <a href="https://github.com/Rishikesh-123/slide-deck-generator/blob/main/presentation.pptx" target="_blank" rel="noopener">Slide Deck Generator</a> (Claude and python-pptx, sample output) and a small <a href="https://github.com/Rishikesh-123/research-synthesizer/blob/main/app.py" target="_blank" rel="noopener">research agent prototype</a>.</p>
-
   </div>
 </section>
 
@@ -265,8 +246,8 @@
       </article>
       <article class="card">
         <header><h3>Financial statement analysis</h3></header>
-        <p>Reading debt notes, covenants and liquidity discussion across 10-K filings, then automating it. My Bank Lending Signal Pipeline pulls lender data from SEC filings for a 66-company universe, and my 10-K Analyzer works toward verifying every quote against the filing.</p>
-        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">Lending pipeline</a><a href="https://github.com/Rishikesh-123/tenk-analyzer" target="_blank" rel="noopener">10-K Analyzer</a></p>
+        <p>Reading debt notes, covenants and liquidity discussion across 10-K filings, then automating it. My Bank Lending Signal Pipeline pulls lender data from SEC filings for a 66-company universe, and my Finance Data Agent turns SEC filing data on six big tech companies into revenue, margin and growth figures.</p>
+        <p class="proof"><b>Proof</b><a href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">Lending pipeline</a><a href="https://github.com/Rishikesh-123/finance-data-agent" target="_blank" rel="noopener">Finance Data Agent</a></p>
         <div class="stack"><span>SEC filings</span><span>Python</span><span>Debt notes</span></div>
       </article>
       <article class="card">
