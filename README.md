@@ -5,9 +5,9 @@ My portfolio site, live at https://rishikesh-123.github.io
 A static site with no build step: plain HTML, CSS and a little JavaScript, hosted on GitHub Pages.
 
 ## Files
-- `index.html`: all the content, in sections (about, experience, projects, skills, education, contact)
+- `index.html`: all the content, in sections (intro, AI and data projects, finance and CFA, experience, skills, education, contact)
 - `assets/style.css`: the design, with light and dark themes
-- `assets/script.js`: theme toggle, mobile menu and the rotating focus line
+- `assets/script.js`: theme toggle, mobile menu, the Finance Data Agent replay, the finance project slider and the job picker
 - `assets/Rishikesh_CV.pdf`: my CV
 
 ## Run it locally
