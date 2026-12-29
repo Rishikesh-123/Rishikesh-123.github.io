@@ -18,9 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Mono:wght@400&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script>
-  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  try { var t = localStorage.getItem('theme'); if (t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   document.documentElement.classList.add('js');
 </script>
 </head>
@@ -41,7 +41,7 @@
     <button class="round" id="theme" type="button" aria-label="Toggle light and dark theme">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="solid" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
     </button>
-    <a class="btn small" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="btn small gold" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
     <button class="round toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
     </button>
@@ -118,6 +118,22 @@
     </div>
   </div>
   <p class="built">Python, pandas, SQL, SQLite, Streamlit, Claude API, GitHub Actions. Built with AI assistance: I set the goals, wrote parts of the data cleaning, hand-checked 10 answers against SEC filings, ran the accuracy tests and reviewed the changes.</p>
+
+  <article class="wide-card">
+    <div class="viz">
+      <strong>66 companies</strong>
+      <div class="flow"><i>10-K debt note</i><i>Claude</i><i>Excel</i></div>
+      <span>One run turns each company's latest 10-K into a row: lender, facility size, rate, maturity, covenants and any going-concern flag.</span>
+    </div>
+    <div>
+      <h3>Bank Lending Signal Pipeline</h3>
+      <p><b>Why I built it.</b> Who lends to a very small public company says a lot about it. A stable bank relationship and a loan from the founder point in opposite directions. That detail sits deep in the debt footnotes, so finding it by hand means opening every filing. Prof. Scott Gibson needed a way to screen for it.</p>
+      <p><b>How it works.</b> It pulls each 10-K from SEC EDGAR, finds the debt note and liquidity discussion, and has Claude sort the lender by a fixed set of rules. The results land in an Excel file color-coded by lender type.</p>
+      <p><b>What it's for.</b> A first-pass screen. Findings get checked against the filing before anyone relies on them.</p>
+      <p class="built">Python, edgartools, Claude API, openpyxl</p>
+      <p class="go"><a href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">Code</a><a href="https://github.com/Rishikesh-123/Gibson-pipeline/blob/main/config.py" target="_blank" rel="noopener">Company list</a></p>
+    </div>
+  </article>
 
   <div class="pair">
     <article>
@@ -305,12 +321,12 @@
   <p>I'm looking for full-time roles from May 2027 in AI, data and business analytics, data engineering, financial analysis, fintech and strategy, in any industry.</p>
   <a class="mail" href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/" target="_blank" rel="noopener">Message me on LinkedIn</a>
   <div class="row">
-    <a class="btn white" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
-    <a class="btn white" href="https://github.com/Rishikesh-123" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn dark" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="btn dark" href="https://github.com/Rishikesh-123" target="_blank" rel="noopener">GitHub</a>
   </div>
   <p class="end"><span>© <span id="year">2026</span> Rishikesh</span><a href="#top">Back to top</a></p>
 </footer>
 
-<script src="assets/script.js"></script>
+<script src="assets/script.js?v=2"></script>
 </body>
 </html>

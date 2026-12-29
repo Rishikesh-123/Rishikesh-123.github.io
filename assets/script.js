@@ -5,8 +5,7 @@
 
   // Theme toggle. The saved choice is a convenience, so storage calls are guarded.
   $('theme').addEventListener('click', function () {
-    var now = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    var next = now === 'dark' ? 'light' : 'dark';
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
