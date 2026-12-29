@@ -204,3 +204,125 @@ if ("IntersectionObserver" in window) {
 } else {
   revealEls.forEach((el) => el.classList.add("is-visible"));
 }
+
+// 6. Subtle moving data-network background (distinct from smoky mist; respects reduced motion)
+(function initNetworkBackground() {
+  const canvas = document.getElementById("bg-canvas");
+  if (!canvas || !canvas.getContext) return;
+
+  const prefersReduced =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (prefersReduced) return;
+
+  const ctx = canvas.getContext("2d");
+  let width = 0;
+  let height = 0;
+  let dpr = 1;
+  let nodes = [];
+  let mouse = { x: null, y: null };
+  const MAX_LINK_DIST = 145;
+  const MOUSE_LINK_DIST = 170;
+
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = Math.floor(width * dpr);
+    canvas.height = Math.floor(height * dpr);
+    canvas.style.width = width + "px";
+    canvas.style.height = height + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    // Keep density calm and fast across phone and laptop screens
+    const count = Math.min(58, Math.max(24, Math.floor((width * height) / 26000)));
+    nodes = Array.from({ length: count }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: (Math.random() - 0.5) * 0.32,
+      vy: (Math.random() - 0.5) * 0.32,
+      r: Math.random() * 1.4 + 1.0,
+      accent: Math.random() < 0.35,
+    }));
+  }
+
+  function palette() {
+    const isLight = document.documentElement.getAttribute("data-theme") === "dark";
+    return isLight
+      ? { dot: "rgba(9, 9, 11, 0.22)", accentDot: "rgba(5, 150, 105, 0.45)", line: "9, 9, 11", accentLine: "5, 150, 105" }
+      : { dot: "rgba(244, 244, 245, 0.28)", accentDot: "rgba(16, 185, 129, 0.65)", line: "244, 244, 245", accentLine: "16, 185, 129" };
+  }
+
+  function tick() {
+    ctx.clearRect(0, 0, width, height);
+    const colors = palette();
+
+    for (let i = 0; i < nodes.length; i++) {
+      const n = nodes[i];
+      n.x += n.vx;
+      n.y += n.vy;
+
+      if (n.x < -10) n.x = width + 10;
+      if (n.x > width + 10) n.x = -10;
+      if (n.y < -10) n.y = height + 10;
+      if (n.y > height + 10) n.y = -10;
+
+      // Connect nearby nodes with hairline lines
+      for (let j = i + 1; j < nodes.length; j++) {
+        const m = nodes[j];
+        const dx = n.x - m.x;
+        const dy = n.y - m.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < MAX_LINK_DIST) {
+          const alpha = (1 - dist / MAX_LINK_DIST) * 0.16;
+          const rgb = n.accent || m.accent ? colors.accentLine : colors.line;
+          ctx.strokeStyle = `rgba(${rgb}, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(n.x, n.y);
+          ctx.lineTo(m.x, m.y);
+          ctx.stroke();
+        }
+      }
+
+      // Gentle cursor tether on desktop
+      if (mouse.x !== null && mouse.y !== null) {
+        const mdx = n.x - mouse.x;
+        const mdy = n.y - mouse.y;
+        const mdist = Math.hypot(mdx, mdy);
+        if (mdist < MOUSE_LINK_DIST) {
+          const alpha = (1 - mdist / MOUSE_LINK_DIST) * 0.28;
+          ctx.strokeStyle = `rgba(${colors.accentLine}, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(n.x, n.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.stroke();
+        }
+      }
+
+      ctx.fillStyle = n.accent ? colors.accentDot : colors.dot;
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    requestAnimationFrame(tick);
+  }
+
+  window.addEventListener("resize", resize, { passive: true });
+  window.addEventListener(
+    "pointermove",
+    (e) => {
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+    },
+    { passive: true }
+  );
+  window.addEventListener("pointerleave", () => {
+    mouse.x = null;
+    mouse.y = null;
+  });
+
+  resize();
+  requestAnimationFrame(tick);
+})();
