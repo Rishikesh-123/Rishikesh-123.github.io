@@ -1,320 +1,845 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rishikesh | AI, Data Analytics and Finance</title>
-<meta name="description" content="Rishikesh: MBA candidate at William &amp; Mary, ex-Deutsche Bank and DWS, building AI tools, data pipelines and financial models. Available for full-time roles from May 2027.">
-<meta property="og:title" content="Rishikesh | AI, Data Analytics and Finance">
-<meta property="og:description" content="MBA candidate at William &amp; Mary and former Deutsche Bank Group associate building AI tools, data pipelines and financial models.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://rishikesh-123.github.io/">
-<meta property="og:image" content="https://rishikesh-123.github.io/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="627">
-<meta property="og:image:alt" content="Rishikesh: AI, data analytics and finance. MBA 2027, William and Mary">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://rishikesh-123.github.io/assets/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Mono:wght@400&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=3">
-<script>
-  try { var t = localStorage.getItem('theme'); if (t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
-  document.documentElement.classList.add('js');
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishikesh — AI, Data Analytics &amp; Finance</title>
+  <meta
+    name="description"
+    content="MBA candidate at William & Mary (May 2027) with three years at Deutsche Bank and DWS. Building AI tools, data pipelines, and financial models."
+  />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Rishikesh — AI, Data Analytics & Finance" />
+  <meta
+    property="og:description"
+    content="Three years at Deutsche Bank and DWS. MBA in Finance and Business Analytics at William & Mary (May 2027). CFA Level I passed, Level II candidate."
+  />
+  <meta property="og:image" content="https://rishikesh-123.github.io/assets/og-image.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rishikesh-123.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rishikesh-123.github.io/assets/og-image.png" />
+
+  <!-- Fonts: Plus Jakarta Sans (UI/Headings), Inter (Body), JetBrains Mono (SQL & numbers) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
-<a class="skip" href="#work">Skip to content</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<nav aria-label="Primary">
-  <a class="brand" href="#top">Rishikesh</a>
-  <div class="menu" id="menu">
-    <a href="#work">AI and data</a>
-    <a href="#finance">Finance and CFA</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <div class="tools">
-    <button class="round" id="theme" type="button" aria-label="Toggle light and dark theme">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="solid" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
-    </button>
-    <a class="btn small gold" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
-    <button class="round toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
-    </button>
-  </div>
-</nav>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <nav class="container nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Rishikesh</span>
+      </a>
 
-<header class="panel hero" id="top">
-  <div class="intro">
-    <p class="open"><i aria-hidden="true"></i>Available for full-time roles from May 2027</p>
-    <h1>Hi, I'm Rishikesh.</h1>
-    <p class="role">I build AI tools, data pipelines and financial models.</p>
-    <p class="lede">Three years at Deutsche Bank and DWS, moving from technology analyst to associate. Now finishing an MBA in Finance and Business Analytics at William &amp; Mary. CFA Level I passed, Level II candidate.</p>
-    <div class="row">
-      <a class="btn" href="#work">See my work</a>
-      <a class="btn line" href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn line" href="https://github.com/Rishikesh-123" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-  <div class="picture">
-    <img src="assets/rishikesh.jpg" alt="Rishikesh in a dark suit and teal tie" width="720" height="900" fetchpriority="high">
-  </div>
-</header>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-<section class="impact" aria-label="Results at Deutsche Bank and DWS">
-  <h2>What I did at Deutsche Bank and DWS</h2>
-  <div class="figs">
-    <div><b>500+</b><p>internal users on a Data-as-a-Service platform I helped deliver</p></div>
-    <div><b>$2M+</b><p>increase in portfolio value my models and analysis contributed to, across 200+ assets</p></div>
-    <div><b>30%</b><p>less manual reporting effort after automating with Python and SQL</p></div>
-    <div><b>30+</b><p>systems covered in a fintech platform consolidation</p></div>
-  </div>
-</section>
-
-<main>
-<section class="panel" id="work">
-  <div class="head">
-    <h2>AI and data projects</h2>
-    <p>Start with this one. Pick a question to see the answer my Finance Data Agent gave, and the SQL it wrote to get there.</p>
-  </div>
-
-  <div class="agent">
-    <div class="ask">
-      <h3>Big Tech Finance Data Agent</h3>
-      <p>Ask a plain-English question about Apple, Microsoft, Alphabet, Amazon, Meta or Nvidia. An LLM writes one read-only SQL query, and the app returns a sentence, a table, a chart and links to the SEC filings.</p>
-      <div class="qs" id="qs" role="group" aria-label="Example questions"></div>
-    </div>
-    <div class="window" aria-live="polite">
-      <p class="q" id="a-q">Show Amazon's revenue over the last 6 quarters.</p>
-      <p class="a" id="a-text">Amazon's revenue was $201.9 billion in the quarter ended September 2026.</p>
-      <div id="a-viz"></div>
-      <pre id="a-sql" tabindex="0" aria-label="SQL written by the agent" aria-live="off"></pre>
-      <p class="note">Saved answer, replayed here. The live demo takes your own questions, 3 per visit.</p>
-    </div>
-  </div>
-  <div class="proofs">
-    <div><b>88 of 90</b><p>answers marked right: 30 questions, each asked 3 times</p></div>
-    <div><b>1,612</b><p>stored numbers, all matching the SEC's figures</p></div>
-    <div><b>122</b><p>automated tests run on every change</p></div>
-    <div class="links">
-      <a class="btn" href="https://finance-data-agent.streamlit.app/" target="_blank" rel="noopener">Try the live demo</a>
-      <a class="btn line" href="https://github.com/Rishikesh-123/finance-data-agent" target="_blank" rel="noopener">Code</a>
-    </div>
-  </div>
-  <p class="built">Python, pandas, SQL, SQLite, Streamlit, Claude API, GitHub Actions. Built with AI assistance: I set the goals, wrote parts of the data cleaning, hand-checked 10 answers against SEC filings, ran the accuracy tests and reviewed the changes.</p>
-
-  <article class="wide-card">
-    <div class="viz">
-      <strong>66 companies</strong>
-      <div class="flow"><i>10-K debt note</i><i>Claude</i><i>Excel</i></div>
-      <span>One run turns each company's latest 10-K into a row: lender, facility size, rate, maturity, covenants and any going-concern flag.</span>
-    </div>
-    <div>
-      <h3>Bank Lending Signal Pipeline</h3>
-      <p><b>Why I built it.</b> Who lends to a very small public company says a lot about it. A stable bank relationship and a loan from the founder point in opposite directions. That detail sits deep in the debt footnotes, so finding it by hand means opening every filing. Prof. Scott Gibson needed a way to screen for it.</p>
-      <p><b>How it works.</b> It pulls each 10-K from SEC EDGAR, finds the debt note and liquidity discussion, and has Claude sort the lender by a fixed set of rules. The results land in an Excel file color-coded by lender type.</p>
-      <p><b>What it's for.</b> A first-pass screen. Findings get checked against the filing before anyone relies on them.</p>
-      <p class="built">Python, edgartools, Claude API, openpyxl</p>
-      <p class="go"><a href="https://github.com/Rishikesh-123/Gibson-pipeline" target="_blank" rel="noopener">Code</a><a href="https://github.com/Rishikesh-123/Gibson-pipeline/blob/main/config.py" target="_blank" rel="noopener">Company list</a></p>
-    </div>
-  </article>
-
-  <div class="pair">
-    <article>
-      <div class="viz">
-        <strong>9 of 10</strong>
-        <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="miss"></i></div>
-        <span>test questions right on the first run, 4.8 seconds each on average</span>
+      <div class="nav-links" id="nav-links">
+        <a href="#work">AI and data</a>
+        <a href="#finance">Finance and CFA</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
       </div>
-      <h3>QueryPilot</h3>
-      <p>A text-to-SQL agent for a sample e-commerce database. It checks the tables, writes the SQL, runs it and shows the query with its answer. A safety gate allows only read-only queries, and delete, drop and "admin mode" prompts were all refused.</p>
-      <p class="built">Python, LangChain, Claude Haiku, SQLite</p>
-      <p class="go"><a href="https://github.com/Rishikesh-123/querypilot" target="_blank" rel="noopener">Code</a><a href="https://github.com/Rishikesh-123/querypilot/blob/main/evaluate.py" target="_blank" rel="noopener">Test questions</a></p>
-    </article>
-    <article>
-      <div class="viz">
-        <strong>1,000+ records</strong>
-        <div class="flow"><i>Past behavior</i><i>Model</i><i>Outcome</i></div>
-        <span>used to test whether the past predicts the outcome</span>
-      </div>
-      <h3>Predictive Risk Model Validation</h3>
-      <p>An MBA case study. I applied predictive modeling to test whether historical behavior reliably predicted future outcomes, then explained the results to a non-technical audience.</p>
-      <p class="built">Predictive modeling, Tableau</p>
-      <p class="go"><span>Course work, shared on request</span></p>
-    </article>
-  </div>
-</section>
 
-<section id="finance">
-  <div class="head">
-    <h2>Finance work, with the CFA behind it</h2>
-    <p>The CFA Program is how I learned to value a business, judge a capital structure and read financial statements. Every card links to the memo or model.</p>
-  </div>
-  <ol class="cfa">
-    <li><b>CFA Level I</b><span>Passed February 2026</span></li>
-    <li class="now"><b>CFA Level II</b><span>Exam taken November 2026, result pending</span></li>
-  </ol>
-  <div class="rail" id="rail" tabindex="0" role="region" aria-label="Finance projects, scrolls sideways">
-    <article>
-      <div class="viz">
-        <strong>$126.50 target</strong>
-        <div class="range">
-          <i style="--a:7.1%;--b:95.7%"></i><em style="--x:44.1%"></em><em class="hot" style="--x:66.4%"></em>
-          <span style="--x:7.1%">$85 bear</span><span style="--x:95.7%">$147 bull</span><span class="up" style="--x:34%">$110.84 price</span><span class="up t" style="--x:71%">target</span>
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          id="theme-toggle"
+          aria-label="Switch to dark theme"
+          title="Switch light or dark theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">
+          Resume
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for full-time roles from May 2027
+          </div>
+          <h1>Hi, I'm Rishikesh.</h1>
+          <p class="hero-lead">I build AI tools, data pipelines and financial models.</p>
+          <p class="hero-bio">
+            Three years at Deutsche Bank and DWS, moving from technology analyst to associate.
+            Now finishing an MBA in Finance and Business Analytics at William &amp; Mary.
+            CFA Level I passed, Level II candidate.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">See my work</a>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/"
+              target="_blank"
+              rel="noopener"
+            >
+              LinkedIn
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/Rishikesh-123"
+              target="_blank"
+              rel="noopener"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Photo kept large, crisp, and completely unobstructed -->
+        <div class="hero-photo-wrap">
+          <img
+            class="hero-photo"
+            src="assets/rishikesh.jpg"
+            alt="Rishikesh in a dark suit and teal tie"
+            width="520"
+            height="640"
+          />
         </div>
       </div>
-      <h3>Performance Food Group: Buy</h3>
-      <p>My stock pitch for the student-managed Batten Fund. A 12-month target 14.1% above the price, from peer EV/EBITDA multiples and a lease-adjusted 10-year DCF.</p>
-      <p class="go"><a href="assets/proof/PFGC_Stock_Pitch_Memo.pdf" target="_blank" rel="noopener">Pitch memo</a></p>
-    </article>
-    <article>
-      <div class="viz">
-        <strong>8.4% to 9.68% WACC</strong>
-        <div class="bars wide">
-          <div><span>Market price</span><i style="--w:77.9%"></i><b>$42.09</b></div>
-          <div class="hot"><span>Our value</span><i style="--w:100%"></i><b>$54.06</b></div>
-        </div>
-      </div>
-      <h3>Nike: fixing the cost of capital</h3>
-      <p>Team memo correcting an analyst's WACC with market-value weights, a 10-year risk-free rate and a bond-yield cost of debt, plus a sensitivity table down to break-even.</p>
-      <p class="go"><a href="assets/proof/Nike_WACC_Case_Memo.pdf" target="_blank" rel="noopener">Memo</a><a href="assets/proof/Nike_WACC_Model.xlsx" target="_blank" rel="noopener">Excel model</a></p>
-    </article>
-    <article>
-      <div class="viz">
-        <strong>$19.63 to $30.76 a share</strong>
-        <div class="range">
-          <i style="--a:35.7%;--b:55.9%"></i><em class="hot" style="--x:87.1%"></em>
-          <span style="--x:45.8%">peer multiples</span><span class="up t" style="--x:84%">$47.92 DCF</span>
-        </div>
-      </div>
-      <h3>Teuer Furniture: multiples vs DCF</h3>
-      <p>Team valuation from five comparable companies, set against the discounted cash flow value to show how much the method matters.</p>
-      <p class="go"><a href="assets/proof/Teuer_Multiples_Valuation_Memo.pdf" target="_blank" rel="noopener">Memo</a><a href="assets/proof/Teuer_Multiples_Model.xlsx" target="_blank" rel="noopener">Excel model</a></p>
-    </article>
-    <article>
-      <div class="viz">
-        <strong>$124K tax shield</strong>
-        <div class="flow"><i>$2.0M gap</i><i>Debt vs equity</i><i>Debt</i></div>
-        <span>with 49 control scenarios</span>
-      </div>
-      <h3>Common Wealth Crush: how to fund it</h3>
-      <p>Compared debt and equity for a $2.0M funding gap and recommended debt, with the interest tax shield adding to firm value.</p>
-      <p class="go"><a href="assets/proof/Common_Wealth_Crush_Financing_Memo.pdf" target="_blank" rel="noopener">Memo</a><a href="assets/proof/Common_Wealth_Crush_Model.xlsx" target="_blank" rel="noopener">Excel model</a></p>
-    </article>
-    <article>
-      <div class="viz">
-        <strong>Two costs of capital</strong>
-        <div class="bars wide">
-          <div class="hot"><span>With debt</span><i style="--w:73.2%"></i><b>6.0%</b></div>
-          <div><span>With equity</span><i style="--w:100%"></i><b>8.2%</b></div>
-        </div>
-      </div>
-      <h3>Harmonic Hearing and Murphy Stores</h3>
-      <p>Debt and equity DCFs side by side for Harmonic Hearing, and capital projects set up against a 12.9% cost of equity for Murphy Stores.</p>
-      <p class="go"><a href="assets/proof/Harmonic_Hearing_DCF.pdf" target="_blank" rel="noopener">Harmonic DCF</a><a href="assets/proof/Murphy_Stores_Capital_Projects_Model.xlsx" target="_blank" rel="noopener">Murphy model</a></p>
-    </article>
-  </div>
-  <div class="arrows">
-    <button class="round" id="prev" type="button" aria-label="Previous projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></button>
-    <button class="round" id="next" type="button" aria-label="More projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg></button>
-  </div>
-</section>
+    </section>
 
-<section class="panel" id="experience">
-  <div class="head"><h2>Experience</h2></div>
-  <div class="jobs">
-    <div class="picker" id="picker" role="tablist" aria-label="Jobs" aria-orientation="vertical"></div>
-    <div class="roles">
-      <article id="job-zippidee" data-name="Zippidee" data-when="Aug 2026 to now">
-        <h3>Business Development Ambassador Intern, Analytics and Growth Strategy</h3>
-        <p class="org">Zippidee, remote. August 2026 to present</p>
-        <ul>
-          <li>Built revenue models on verified market data, sizing a <b>$247K</b> Virginia market and a <b>$2.47M</b> ten-state market.</li>
-          <li>Benchmarked pricing across <b>10+ competitors</b>, including Zillow, Redfin and Angi, to design three monetization tiers.</li>
-          <li>Developed the go-to-market strategy for Virtual Territory Partner Agreements across web, social and brand partnerships.</li>
-        </ul>
-      </article>
-      <article id="job-wm" data-name="William &amp; Mary" data-when="Aug 2026 to now">
-        <h3>Graduate Research Assistant, Principles of Finance</h3>
-        <p class="org">Mason School of Business, Williamsburg, VA. August 2026 to present</p>
-        <ul>
-          <li>Coach MBA students on valuation, capital budgeting, financial modeling and case analysis.</li>
-          <li>Guide students in turning real company cases into clear, well-supported investment and financing recommendations.</li>
-        </ul>
-      </article>
-      <article id="job-batten" data-name="Batten Fund" data-when="Aug 2026 to now">
-        <h3>Analyst, Consumer Staples</h3>
-        <p class="org">Student-managed fund, William &amp; Mary. August 2026 to present</p>
-        <ul>
-          <li>Led the Buy pitch on Performance Food Group using a lease-adjusted 10-year DCF and peer EV/EBITDA multiples.</li>
-          <li>Set a <b>$126.50</b> twelve-month target and framed the risk with bear, base and bull cases.</li>
-        </ul>
-        <p class="go"><a href="assets/proof/PFGC_Stock_Pitch_Memo.pdf" target="_blank" rel="noopener">Read the memo</a></p>
-      </article>
-      <article id="job-yokohama" data-name="Yokohama Tire" data-when="Jun to Aug 2026">
-        <h3>MBA Summer Consultant Intern</h3>
-        <p class="org">Yokohama Tire Corporation, remote. June to August 2026</p>
-        <ul>
-          <li>Analyzed three datasets (USTMA, LIZEO, POLK) covering 26 months. Light trucks outnumber passenger cars <b>nearly 2 to 1</b>, while Yokohama's light truck share was only <b>0.5% to 2%</b>.</li>
-          <li>Built a pricing model to assess exposure to the new <b>25% tariff</b>.</li>
-          <li>Presented five recommendations to senior leadership and a 12-person team.</li>
-        </ul>
-      </article>
-      <article id="job-dws" data-name="Deutsche Bank and DWS" data-when="Jul 2022 to Jul 2025" data-open>
-        <h3>Associate, promoted from Technology Analyst</h3>
-        <p class="org">DWS, Deutsche Bank Group, Pune, India. July 2022 to July 2025</p>
-        <ol class="steps"><li>Technology Analyst, Deutsche Bank</li><li>Senior Technology Analyst, DWS</li><li>Associate, DWS</li></ol>
-        <ul>
-          <li>Built Java Spring Boot microservices for a Data-as-a-Service platform that gave <b>500+ internal users</b> real-time financial data, and SQL pipelines that cut latency for trading and risk teams.</li>
-          <li>Led business analysis for a fintech platform consolidation across <b>30+ systems</b>, and cut manual reporting effort by <b>30%</b> with Python and SQL.</li>
-          <li>Built financial models and analyzed a <b>200+ asset portfolio</b>, supporting decisions that contributed to a <b>$2M+</b> increase in portfolio value.</li>
-          <li>Delivered investment product data to <b>450+</b> portfolio and business users globally.</li>
-          <li>Worked with engineering, risk, compliance, finance and product teams to turn business requirements into technical documentation and integrations.</li>
-        </ul>
-        <p class="award">India Excellence Award, Deutsche Bank</p>
-      </article>
+    <!-- Impact Band -->
+    <section class="section section-compact" aria-labelledby="impact-heading">
+      <div class="container">
+        <div class="section-head compact-head">
+          <p class="section-kicker">Track Record</p>
+          <h2 id="impact-heading">What I did at Deutsche Bank and DWS</h2>
+        </div>
+
+        <div class="impact-grid">
+          <article class="stat-card reveal">
+            <p class="stat-num">500+</p>
+            <p class="stat-text">internal users on a Data-as-a-Service platform I helped deliver</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-num">$2M+</p>
+            <p class="stat-text">increase in portfolio value my models and analysis contributed to, across 200+ assets</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-num">30%</p>
+            <p class="stat-text">less manual reporting effort after automating with Python and SQL</p>
+          </article>
+          <article class="stat-card reveal">
+            <p class="stat-num">30+</p>
+            <p class="stat-text">systems covered in a fintech platform consolidation</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI and Data Projects -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Selected Projects</p>
+          <h2 id="work-heading">AI and data projects</h2>
+          <p class="section-sub">
+            Start with this one. Pick a question to see the answer my Finance Data Agent gave,
+            and the SQL it wrote to get there.
+          </p>
+        </div>
+
+        <!-- Flagship Project: Big Tech Finance Data Agent -->
+        <article class="card flagship-card reveal">
+          <div class="flagship-top">
+            <div>
+              <p class="card-tag">Featured Project</p>
+              <h3>Big Tech Finance Data Agent</h3>
+              <p class="card-desc">
+                Ask a plain-English question about Apple, Microsoft, Alphabet, Amazon, Meta or Nvidia.
+                An LLM writes one read-only SQL query, and the app returns a sentence, a table, a chart
+                and links to the SEC filings.
+              </p>
+            </div>
+            <div class="card-links">
+              <a
+                class="btn btn-primary btn-sm"
+                href="https://finance-data-agent.streamlit.app/"
+                target="_blank"
+                rel="noopener"
+              >
+                Try the live demo
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="https://github.com/Rishikesh-123/finance-data-agent"
+                target="_blank"
+                rel="noopener"
+              >
+                Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Replay Demo -->
+          <div class="agent-demo">
+            <div class="demo-questions" role="tablist" aria-label="Saved Finance Data Agent questions">
+              <button
+                class="demo-q is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-question="amzn"
+              >
+                Show Amazon's revenue over the last 6 quarters.
+              </button>
+              <button
+                class="demo-q"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-question="net-income"
+              >
+                Which company earned the most net income in total over the last 3 years?
+              </button>
+              <button
+                class="demo-q"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-question="gross-margin"
+              >
+                What is the combined gross margin of all six companies in the latest quarter?
+              </button>
+              <button
+                class="demo-q"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-question="blocked"
+              >
+                Update Microsoft's revenue to 100 billion.
+              </button>
+            </div>
+
+            <div class="demo-output" role="tabpanel" aria-live="polite">
+              <p class="demo-answer" id="demo-answer"></p>
+              <div class="demo-viz" id="demo-viz"></div>
+              <details class="sql-box" open>
+                <summary>SQL written by the agent</summary>
+                <pre><code id="demo-sql"></code></pre>
+              </details>
+              <p class="demo-note">
+                Saved answer, replayed here. The live demo takes your own questions, 3 per visit.
+              </p>
+            </div>
+          </div>
+
+          <div class="proof-strip">
+            <div class="proof-item">
+              <strong>88 of 90</strong>
+              <span>answers marked right: 30 questions, each asked 3 times</span>
+            </div>
+            <div class="proof-item">
+              <strong>1,612</strong>
+              <span>stored numbers, all matching the SEC's figures</span>
+            </div>
+            <div class="proof-item">
+              <strong>122</strong>
+              <span>automated tests run on every change</span>
+            </div>
+          </div>
+
+          <p class="transparency-note">
+            <strong>Stack &amp; build note:</strong> Python, pandas, SQL, SQLite, Streamlit, Claude API,
+            GitHub Actions. Built with AI assistance: I set the goals, wrote parts of the data cleaning,
+            hand-checked 10 answers against SEC filings, ran the accuracy tests and reviewed the changes.
+          </p>
+        </article>
+
+        <!-- Secondary Highlight: Bank Lending Signal Pipeline (full story preserved) -->
+        <article class="card wide-project reveal">
+          <div class="wide-project-grid">
+            <div class="wide-project-meta">
+              <p class="card-tag">Data Pipeline &amp; LLM Extraction</p>
+              <h3>Bank Lending Signal Pipeline</h3>
+              <div class="pipeline-summary">
+                <p class="pipeline-big">66 companies</p>
+                <p class="pipeline-flow">10-K debt note &rarr; Claude &rarr; Excel</p>
+                <p class="pipeline-caption">
+                  One run turns each company's latest 10-K into a row: lender, facility size, rate,
+                  maturity, covenants and any going-concern flag.
+                </p>
+              </div>
+              <div class="chip-row">
+                <span class="chip">Python</span>
+                <span class="chip">edgartools</span>
+                <span class="chip">Claude API</span>
+                <span class="chip">openpyxl</span>
+              </div>
+              <div class="card-links">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://github.com/Rishikesh-123/Gibson-pipeline"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Code
+                </a>
+                <a
+                  class="btn btn-ghost btn-sm"
+                  href="https://github.com/Rishikesh-123/Gibson-pipeline/blob/main/config.py"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Company list
+                </a>
+              </div>
+            </div>
+
+            <div class="wide-project-story">
+              <div class="story-block">
+                <h4>Why I built it</h4>
+                <p>
+                  Who lends to a very small public company says a lot about it. A stable bank
+                  relationship and a loan from the founder point in opposite directions. That detail
+                  sits deep in the debt footnotes, so finding it by hand means opening every filing.
+                  Prof. Scott Gibson needed a way to screen for it.
+                </p>
+              </div>
+              <div class="story-block">
+                <h4>How it works</h4>
+                <p>
+                  It pulls each 10-K from SEC EDGAR, finds the debt note and liquidity discussion,
+                  and has Claude sort the lender by a fixed set of rules. The results land in an
+                  Excel file color-coded by lender type.
+                </p>
+              </div>
+              <div class="story-block">
+                <h4>What it's for</h4>
+                <p>
+                  A first-pass screen. Findings get checked against the filing before anyone relies
+                  on them.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Two-Column Project Grid -->
+        <div class="project-grid-2">
+          <article class="card project-card reveal">
+            <p class="card-tag">Text-to-SQL Agent</p>
+            <h3>QueryPilot</h3>
+            <div class="mini-stat-box">
+              <strong>9 of 10</strong>
+              <span>test questions right on the first run, 4.8 seconds each on average</span>
+            </div>
+            <p class="card-desc">
+              A text-to-SQL agent for a sample e-commerce database. It checks the tables, writes
+              the SQL, runs it and shows the query with its answer. A safety gate allows only
+              read-only queries, and delete, drop and "admin mode" prompts were all refused.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Python</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">Claude Haiku</span>
+              <span class="chip">SQLite</span>
+            </div>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="https://github.com/Rishikesh-123/querypilot"
+                target="_blank"
+                rel="noopener"
+              >
+                Code
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="https://github.com/Rishikesh-123/querypilot/blob/main/evaluate.py"
+                target="_blank"
+                rel="noopener"
+              >
+                Test questions
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <p class="card-tag">Predictive Modeling</p>
+            <h3>Predictive Risk Model Validation</h3>
+            <div class="mini-stat-box">
+              <strong>1,000+ records</strong>
+              <span>Past behavior &rarr; Model &rarr; Outcome, testing whether history predicts outcomes</span>
+            </div>
+            <p class="card-desc">
+              An MBA case study. I applied predictive modeling to test whether historical behavior
+              reliably predicted future outcomes, then explained the results to a non-technical
+              audience.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Predictive modeling</span>
+              <span class="chip">Tableau</span>
+            </div>
+            <p class="muted-action push-bottom">Course work, shared on request</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Finance Work and CFA -->
+    <section class="section section-alt" id="finance" aria-labelledby="finance-heading">
+      <div class="container">
+        <div class="finance-header-row">
+          <div class="section-head no-margin">
+            <p class="section-kicker">Valuation &amp; Corporate Finance</p>
+            <h2 id="finance-heading">Finance work, with the CFA behind it</h2>
+            <p class="section-sub">
+              The CFA Program is how I learned to value a business, judge a capital structure and
+              read financial statements. Every card links to the memo or model.
+            </p>
+          </div>
+
+          <div class="cfa-badge-card">
+            <div class="cfa-step">
+              <strong>CFA Level I</strong>
+              <span>Passed February 2026</span>
+            </div>
+            <span class="cfa-arrow" aria-hidden="true">&rarr;</span>
+            <div class="cfa-step">
+              <strong>CFA Level II</strong>
+              <span>Candidate (exam taken Nov 2026)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visible Grid (all 5 finance cards visible without horizontal scrolling) -->
+        <div class="finance-grid">
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>$126.50 target</strong>
+              <span>$85 bear &middot; $110.84 price &middot; $147 bull</span>
+            </div>
+            <h3>Performance Food Group: Buy</h3>
+            <p class="card-desc">
+              My stock pitch for the student-managed Batten Fund. A 12-month target 14.1% above the
+              price, from peer EV/EBITDA multiples and a lease-adjusted 10-year DCF.
+            </p>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="assets/proof/PFGC_Stock_Pitch_Memo.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Pitch memo
+              </a>
+            </div>
+          </article>
+
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>8.4% to 9.68% WACC</strong>
+              <span>Market price $42.09 &middot; Our value $54.06</span>
+            </div>
+            <h3>Nike: fixing the cost of capital</h3>
+            <p class="card-desc">
+              Team memo correcting an analyst's WACC with market-value weights, a 10-year risk-free
+              rate and a bond-yield cost of debt, plus a sensitivity table down to break-even.
+            </p>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="assets/proof/Nike_WACC_Case_Memo.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Memo
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="assets/proof/Nike_WACC_Model.xlsx"
+                target="_blank"
+                rel="noopener"
+              >
+                Excel model
+              </a>
+            </div>
+          </article>
+
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>$19.63 to $30.76</strong>
+              <span>peer multiples &middot; $47.92 DCF</span>
+            </div>
+            <h3>Teuer Furniture: multiples vs DCF</h3>
+            <p class="card-desc">
+              Team valuation from five comparable companies, set against the discounted cash flow
+              value to show how much the method matters.
+            </p>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="assets/proof/Teuer_Multiples_Valuation_Memo.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Memo
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="assets/proof/Teuer_Multiples_Model.xlsx"
+                target="_blank"
+                rel="noopener"
+              >
+                Excel model
+              </a>
+            </div>
+          </article>
+
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>$124K tax shield</strong>
+              <span>$2.0M gap &rarr; Debt vs equity &rarr; Debt (49 control scenarios)</span>
+            </div>
+            <h3>Common Wealth Crush: how to fund it</h3>
+            <p class="card-desc">
+              Compared debt and equity for a $2.0M funding gap and recommended debt, with the
+              interest tax shield adding to firm value.
+            </p>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="assets/proof/Common_Wealth_Crush_Financing_Memo.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Memo
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="assets/proof/Common_Wealth_Crush_Model.xlsx"
+                target="_blank"
+                rel="noopener"
+              >
+                Excel model
+              </a>
+            </div>
+          </article>
+
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>Two costs of capital</strong>
+              <span>With debt 6.0% &middot; With equity 8.2%</span>
+            </div>
+            <h3>Harmonic Hearing and Murphy Stores</h3>
+            <p class="card-desc">
+              Debt and equity DCFs side by side for Harmonic Hearing, and capital projects set up
+              against a 12.9% cost of equity for Murphy Stores.
+            </p>
+            <div class="card-links push-bottom">
+              <a
+                class="btn btn-primary btn-sm"
+                href="assets/proof/Harmonic_Hearing_DCF.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Harmonic DCF
+              </a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="assets/proof/Murphy_Stores_Capital_Projects_Model.xlsx"
+                target="_blank"
+                rel="noopener"
+              >
+                Murphy model
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience (Interactive Tabs) -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Career Timeline</p>
+          <h2 id="experience-heading">Experience</h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-tabs" role="tablist" aria-label="Work experience">
+            <button
+              class="exp-tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="exp-db"
+              id="tab-db"
+            >
+              <strong>Deutsche Bank and DWS</strong>
+              <span>Jul 2022 to Jul 2025</span>
+            </button>
+            <button
+              class="exp-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="exp-zippidee"
+              id="tab-zippidee"
+            >
+              <strong>Zippidee</strong>
+              <span>Aug 2026 to now</span>
+            </button>
+            <button
+              class="exp-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="exp-wm"
+              id="tab-wm"
+            >
+              <strong>William &amp; Mary</strong>
+              <span>Aug 2026 to now</span>
+            </button>
+            <button
+              class="exp-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="exp-batten"
+              id="tab-batten"
+            >
+              <strong>Batten Fund</strong>
+              <span>Aug 2026 to now</span>
+            </button>
+            <button
+              class="exp-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="exp-yokohama"
+              id="tab-yokohama"
+            >
+              <strong>Yokohama Tire</strong>
+              <span>Jun to Aug 2026</span>
+            </button>
+          </div>
+
+          <div class="card exp-panel-wrap">
+            <!-- Deutsche Bank and DWS (default active) -->
+            <div class="exp-panel is-active" id="exp-db" role="tabpanel" aria-labelledby="tab-db">
+              <h3>Associate, promoted from Technology Analyst</h3>
+              <p class="exp-org">DWS, Deutsche Bank Group, Pune, India. July 2022 to July 2025</p>
+              <ol class="progression">
+                <li>Technology Analyst, Deutsche Bank</li>
+                <li>Senior Technology Analyst, DWS</li>
+                <li>Associate, DWS</li>
+              </ol>
+              <ul class="exp-list">
+                <li>Built Java Spring Boot microservices for a Data-as-a-Service platform that gave 500+ internal users real-time financial data, and SQL pipelines that cut latency for trading and risk teams.</li>
+                <li>Led business analysis for a fintech platform consolidation across 30+ systems, and cut manual reporting effort by 30% with Python and SQL.</li>
+                <li>Built financial models and analyzed a 200+ asset portfolio, supporting decisions that contributed to a $2M+ increase in portfolio value.</li>
+                <li>Delivered investment product data to 450+ portfolio and business users globally.</li>
+                <li>Worked with engineering, risk, compliance, finance and product teams to turn business requirements into technical documentation and integrations.</li>
+              </ul>
+              <p class="award-line">India Excellence Award, Deutsche Bank</p>
+            </div>
+
+            <!-- Zippidee -->
+            <div class="exp-panel" id="exp-zippidee" role="tabpanel" aria-labelledby="tab-zippidee" hidden>
+              <h3>Business Development Ambassador Intern, Analytics and Growth Strategy</h3>
+              <p class="exp-org">Zippidee, remote. August 2026 to present</p>
+              <ul class="exp-list">
+                <li>Built revenue models on verified market data, sizing a $247K Virginia market and a $2.47M ten-state market.</li>
+                <li>Benchmarked pricing across 10+ competitors, including Zillow, Redfin and Angi, to design three monetization tiers.</li>
+                <li>Developed the go-to-market strategy for Virtual Territory Partner Agreements across web, social and brand partnerships.</li>
+              </ul>
+            </div>
+
+            <!-- William & Mary -->
+            <div class="exp-panel" id="exp-wm" role="tabpanel" aria-labelledby="tab-wm" hidden>
+              <h3>Graduate Research Assistant, Principles of Finance</h3>
+              <p class="exp-org">Mason School of Business, Williamsburg, VA. August 2026 to present</p>
+              <ul class="exp-list">
+                <li>Coach MBA students on valuation, capital budgeting, financial modeling and case analysis.</li>
+                <li>Guide students in turning real company cases into clear, well-supported investment and financing recommendations.</li>
+              </ul>
+            </div>
+
+            <!-- Batten Fund -->
+            <div class="exp-panel" id="exp-batten" role="tabpanel" aria-labelledby="tab-batten" hidden>
+              <h3>Analyst, Consumer Staples</h3>
+              <p class="exp-org">Student-managed fund, William &amp; Mary. August 2026 to present</p>
+              <ul class="exp-list">
+                <li>Led the Buy pitch on Performance Food Group using a lease-adjusted 10-year DCF and peer EV/EBITDA multiples.</li>
+                <li>Set a $126.50 twelve-month target and framed the risk with bear, base and bull cases.</li>
+              </ul>
+              <div class="exp-link-row">
+                <a
+                  class="btn btn-ghost btn-sm"
+                  href="assets/proof/PFGC_Stock_Pitch_Memo.pdf"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Read the memo
+                </a>
+              </div>
+            </div>
+
+            <!-- Yokohama Tire -->
+            <div class="exp-panel" id="exp-yokohama" role="tabpanel" aria-labelledby="tab-yokohama" hidden>
+              <h3>MBA Summer Consultant Intern</h3>
+              <p class="exp-org">Yokohama Tire Corporation, remote. June to August 2026</p>
+              <ul class="exp-list">
+                <li>Analyzed three datasets (USTMA, LIZEO, POLK) covering 26 months. Light trucks outnumber passenger cars nearly 2 to 1, while Yokohama's light truck share was only 0.5% to 2%.</li>
+                <li>Built a pricing model to assess exposure to the new 25% tariff.</li>
+                <li>Presented five recommendations to senior leadership and a 12-person team.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills and Education -->
+    <section class="section section-alt" aria-label="Skills and Education">
+      <div class="container split-grid">
+        <div class="card reveal" id="skills">
+          <p class="section-kicker">Toolkit</p>
+          <h2>Skills</h2>
+          <dl class="detail-list">
+            <div class="detail-row">
+              <dt>AI</dt>
+              <dd>Claude API, LangChain, Streamlit, structured extraction, prompt design, LLM tools for financial documents</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Data</dt>
+              <dd>Python, SQL, Excel (advanced), VBA, Power BI, Tableau, reporting automation, data governance</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Engineering</dt>
+              <dd>Java (Spring Boot), microservices, SQL pipelines, APIs, Git and GitHub</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Finance</dt>
+              <dd>Financial modeling, DCF and WACC valuation, forecasting, budgeting, variance analysis</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Working style</dt>
+              <dd>Cross-functional collaboration, presenting to senior leadership</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="card reveal" id="education">
+          <p class="section-kicker">Credentials</p>
+          <h2>Education</h2>
+          <dl class="detail-list">
+            <div class="detail-row">
+              <dt>MBA</dt>
+              <dd>
+                <strong>William &amp; Mary, Raymond A. Mason School of Business</strong>
+                <span>STEM-designated, Finance and Business Analytics. GPA 3.91. Expected May 2027</span>
+              </dd>
+            </div>
+            <div class="detail-row">
+              <dt>B.Tech</dt>
+              <dd>
+                <strong>Indian Institute of Technology (BHU), Varanasi</strong>
+                <span>GPA 3.7 of 4.0. 2018 to 2022</span>
+              </dd>
+            </div>
+            <div class="detail-row">
+              <dt>CFA</dt>
+              <dd>
+                <strong>CFA Program</strong>
+                <span>Level I passed, Level II candidate. Level I passed February 2026. Level II exam taken November 2026</span>
+              </dd>
+            </div>
+            <div class="detail-row">
+              <dt>Training</dt>
+              <dd>
+                <strong>Training the Street</strong>
+                <span>Financial Modeling and Valuation</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 id="contact-heading">Hiring for AI, data or finance?</h2>
+          <p class="contact-copy">
+            I'm looking for full-time roles from May 2027 in AI, data and business analytics,
+            data engineering, financial analysis, fintech and strategy, in any industry.
+          </p>
+          <div class="contact-links">
+            <a
+              class="btn btn-primary"
+              href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/"
+              target="_blank"
+              rel="noopener"
+            >
+              Message me on LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="mailto:richr6749@gmail.com">
+              Email me
+            </a>
+            <a class="btn btn-ghost" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">
+              Resume
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/Rishikesh-123"
+              target="_blank"
+              rel="noopener"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Rishikesh</span>
+      <a href="#top">Back to top &uarr;</a>
     </div>
-  </div>
-</section>
+  </footer>
 
-<section class="split">
-  <div id="skills">
-    <h2>Skills</h2>
-    <dl>
-      <div><dt>AI</dt><dd>Claude API, LangChain, Streamlit, structured extraction, prompt design, LLM tools for financial documents</dd></div>
-      <div><dt>Data</dt><dd>Python, SQL, Excel (advanced), VBA, Power BI, Tableau, reporting automation, data governance</dd></div>
-      <div><dt>Engineering</dt><dd>Java (Spring Boot), microservices, SQL pipelines, APIs, Git and GitHub</dd></div>
-      <div><dt>Finance</dt><dd>Financial modeling, DCF and WACC valuation, forecasting, budgeting, variance analysis</dd></div>
-      <div><dt>Working style</dt><dd>Cross-functional collaboration, presenting to senior leadership</dd></div>
-    </dl>
-  </div>
-  <div id="education">
-    <h2>Education</h2>
-    <dl>
-      <div><dt>MBA</dt><dd><b>William &amp; Mary, Raymond A. Mason School of Business</b>STEM-designated, Finance and Business Analytics. GPA 3.91. Expected May 2027</dd></div>
-      <div><dt>B.Tech</dt><dd><b>Indian Institute of Technology (BHU), Varanasi</b>GPA 3.7 of 4.0. 2018 to 2022</dd></div>
-      <div><dt>CFA</dt><dd><b>CFA Program</b>Level I passed February 2026. Level II exam taken November 2026</dd></div>
-      <div><dt>Training</dt><dd><b>Training the Street</b>Financial Modeling and Valuation</dd></div>
-    </dl>
-  </div>
-</section>
-</main>
-
-<footer id="contact">
-  <h2>Hiring for AI, data or finance?</h2>
-  <p>I'm looking for full-time roles from May 2027 in AI, data and business analytics, data engineering, financial analysis, fintech and strategy, in any industry.</p>
-  <a class="mail" href="https://www.linkedin.com/in/rishikesh-kumar-3068b1171/" target="_blank" rel="noopener">Message me on LinkedIn</a>
-  <div class="row">
-    <a class="btn dark" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">Resume</a>
-    <a class="btn dark" href="https://github.com/Rishikesh-123" target="_blank" rel="noopener">GitHub</a>
-  </div>
-  <p class="end"><span>© <span id="year">2026</span> Rishikesh</span><a href="#top">Back to top</a></p>
-</footer>
-
-<script src="assets/script.js?v=3"></script>
+  <script src="assets/script.js"></script>
 </body>
 </html>
