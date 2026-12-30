@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -29,7 +29,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="assets/style.css?v=4" />
+  <link rel="stylesheet" href="assets/style.css?v=5" />
 </head>
 <body id="top">
   <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
@@ -69,10 +69,10 @@
           class="theme-toggle"
           type="button"
           id="theme-toggle"
-          aria-label="Switch to dark theme"
+          aria-label="Switch to light theme"
           title="Switch light or dark theme"
         >
-          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-icon" aria-hidden="true">☀</span>
         </button>
         <a class="btn btn-primary btn-sm" href="assets/Rishikesh_CV.pdf" target="_blank" rel="noopener">
           Resume
@@ -395,7 +395,24 @@
             <h3>Predictive Risk Model Validation</h3>
             <div class="mini-stat-box">
               <strong>1,000+ records</strong>
-              <span>Past behavior &rarr; Model &rarr; Outcome, testing whether history predicts outcomes</span>
+              <span>tested to see if past behavior predicts future outcomes</span>
+            </div>
+            <div class="risk-thumb" role="img" aria-label="Illustrative layout of a Tableau predictive risk validation view">
+              <div class="risk-thumb-head">
+                <span>Tableau Case Study View</span>
+                <span class="risk-thumb-dot" aria-hidden="true"></span>
+              </div>
+              <svg viewBox="0 0 280 56" class="risk-thumb-svg" aria-hidden="true">
+                <line x1="10" y1="46" x2="270" y2="46" class="thumb-axis" />
+                <rect x="22" y="30" width="22" height="16" rx="3" class="thumb-bar" />
+                <rect x="54" y="24" width="22" height="22" rx="3" class="thumb-bar" />
+                <rect x="86" y="18" width="22" height="28" rx="3" class="thumb-bar" />
+                <rect x="118" y="22" width="22" height="24" rx="3" class="thumb-bar" />
+                <rect x="150" y="13" width="22" height="33" rx="3" class="thumb-bar-accent" />
+                <rect x="182" y="16" width="22" height="30" rx="3" class="thumb-bar" />
+                <rect x="214" y="10" width="22" height="36" rx="3" class="thumb-bar-accent" />
+                <path d="M33 27 L65 22 L97 16 L129 20 L161 11 L193 14 L225 8" class="thumb-line" />
+              </svg>
             </div>
             <p class="card-desc">
               An MBA case study. I applied predictive modeling to test whether historical behavior
@@ -557,10 +574,10 @@
               <strong>Two costs of capital</strong>
               <span>With debt 6.0% &middot; With equity 8.2%</span>
             </div>
-            <h3>Harmonic Hearing and Murphy Stores</h3>
+            <h3>Harmonic Hearing: debt vs equity DCF</h3>
             <p class="card-desc">
-              Debt and equity DCFs side by side for Harmonic Hearing, and capital projects set up
-              against a 12.9% cost of equity for Murphy Stores.
+              Debt and equity DCFs set side by side to show how financing changes the cost of
+              capital and valuation.
             </p>
             <div class="card-links push-bottom">
               <a
@@ -571,8 +588,22 @@
               >
                 Harmonic DCF
               </a>
+            </div>
+          </article>
+
+          <article class="card finance-card reveal">
+            <div class="finance-metric">
+              <strong>12.9% cost of equity</strong>
+              <span>Capital budgeting model</span>
+            </div>
+            <h3>Murphy Stores: capital projects</h3>
+            <p class="card-desc">
+              Capital projects set up and evaluated against a 12.9% cost of equity for Murphy
+              Stores.
+            </p>
+            <div class="card-links push-bottom">
               <a
-                class="btn btn-ghost btn-sm"
+                class="btn btn-primary btn-sm"
                 href="assets/proof/Murphy_Stores_Capital_Projects_Model.xlsx"
                 target="_blank"
                 rel="noopener"
@@ -604,7 +635,7 @@
               id="tab-db"
             >
               <strong>Deutsche Bank and DWS</strong>
-              <span>Jul 2022 to Jul 2025</span>
+              <span>Jul 2022 to Jul 2025 &middot; Prior full-time</span>
             </button>
             <button
               class="exp-tab"
@@ -780,7 +811,7 @@
               <dt>CFA</dt>
               <dd>
                 <strong>CFA Program</strong>
-                <span>Level I passed, Level II candidate. Level I passed February 2026. Level II exam taken November 2026</span>
+                <span>Level I passed (Feb 2026), Level II candidate (exam taken Nov 2026)</span>
               </dd>
             </div>
             <div class="detail-row">
@@ -803,7 +834,7 @@
           <h2 id="contact-heading">Hiring for AI, data or finance?</h2>
           <p class="contact-copy">
             I'm looking for full-time roles from May 2027 in AI, data and business analytics,
-            data engineering, financial analysis, fintech and strategy, in any industry.
+            data engineering, financial analysis, fintech and strategy.
           </p>
           <div class="contact-links">
             <a
@@ -841,6 +872,6 @@
     </div>
   </footer>
 
-  <script src="assets/script.js?v=4"></script>
+  <script src="assets/script.js?v=5"></script>
 </body>
 </html>

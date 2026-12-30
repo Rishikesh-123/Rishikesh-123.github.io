@@ -130,19 +130,21 @@ function setTheme(theme) {
     themeToggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
   }
   try {
-    localStorage.setItem("rishikesh-theme", theme);
+    localStorage.setItem("rishikesh-theme-v2", theme);
   } catch {
     // Ignore storage errors in restricted browsing modes.
   }
 }
 
 try {
-  const saved = localStorage.getItem("rishikesh-theme");
+  const saved = localStorage.getItem("rishikesh-theme-v2");
   if (saved === "dark" || saved === "light") {
     setTheme(saved);
+  } else {
+    setTheme("dark");
   }
 } catch {
-  // Default remains light.
+  setTheme("dark");
 }
 
 if (themeToggle) {
@@ -181,7 +183,7 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    { threshold: 0.1 }
+    { threshold: 0.02, rootMargin: "0px 0px -10px 0px" }
   );
   revealEls.forEach((el) => revealObserver.observe(el));
 
@@ -246,9 +248,9 @@ if ("IntersectionObserver" in window) {
   }
 
   function palette() {
-    const isLight = document.documentElement.getAttribute("data-theme") === "dark";
+    const isLight = document.documentElement.getAttribute("data-theme") === "light";
     return isLight
-      ? { dot: "rgba(9, 9, 11, 0.22)", accentDot: "rgba(5, 150, 105, 0.45)", line: "9, 9, 11", accentLine: "5, 150, 105" }
+      ? { dot: "rgba(9, 9, 11, 0.20)", accentDot: "rgba(5, 150, 105, 0.45)", line: "9, 9, 11", accentLine: "5, 150, 105" }
       : { dot: "rgba(244, 244, 245, 0.28)", accentDot: "rgba(16, 185, 129, 0.65)", line: "244, 244, 245", accentLine: "16, 185, 129" };
   }
 
